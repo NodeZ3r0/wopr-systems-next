@@ -11,7 +11,7 @@
     "audit:mobile": "node scripts/mobile-audit.mjs"
   },
   "dependencies": {
-    "next": "16.4.3",
+    "next": "16.5.3",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
